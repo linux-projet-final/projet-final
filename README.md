@@ -1,5 +1,3 @@
-<img width="714" height="342" alt="Capture d’écran 2026-11-26 à 15 29 38" src="https://github.com/user-attachments/assets/98e33072-f8bb-450b-aaf7-1552124cfc1d" />
-<img width="421" height="72" alt="Capture d’écran 2026-11-26 à 15 27 09" src="https://github.com/user-attachments/assets/4ab6bac3-52e9-450c-84b2-970941bec7d1" />
 # Projet Final - 18/12
 
 ## Brief du projet
@@ -53,9 +51,9 @@ Maxence s'est occupé de développer le serveur et les scripts.
 
 Manech s'est occupé de la partie github, rulesets et de l'automatisation du workflow
 
-<img width="714" height="342" alt="Capture d’écran 2026-11-26 à 15 29 38" src="https://github.com/user-attachments/assets/1c953e5c-f6a3-479d-977b-a623b2e7aef6" />
-<img width="421" height="72" alt="Capture d’écran 2026-11-26 à 15 27 09" src="https://github.com/user-attachments/assets/d0c448eb-bff7-4d44-ad57-c2f7788b4871" />
-<img width="1174" height="1560" alt="IMG_0444" src="https://github.com/user-attachments/assets/8cbc1955-18b6-410f-8f96-ae46671fdc42" />
+<img width="357" height="171" alt="Capture d’écran 2026-11-26 à 15 29 38" src="https://github.com/user-attachments/assets/1c953e5c-f6a3-479d-977b-a623b2e7aef6" />
+<img width="210.5" height="36" alt="Capture d’écran 2026-11-26 à 15 27 09" src="https://github.com/user-attachments/assets/d0c448eb-bff7-4d44-ad57-c2f7788b4871" />
+<img width="391" height="520" alt="IMG_0444" src="https://github.com/user-attachments/assets/8cbc1955-18b6-410f-8f96-ae46671fdc42" />
 
 
 
